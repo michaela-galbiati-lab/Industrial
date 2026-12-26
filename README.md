@@ -32,3 +32,6 @@ Publique apenas `build/`.
 - `src/index.js`: ponto de entrada.
 - `src/App.test.js`: testes de navegação, comparação e exportação.
 - `public/index.html`: metadados em português.
+
+## Edição de apresentação de pesquisa (2026)
+Dossiê demonstrativo com nova identidade em navy, azul e turquesa, duas ilustrações vetoriais autorais (não são micrografias ou fotos de laboratório), menu lateral no mobile, seção de planejamento em quatro marcos e simulador de alocação hipotética com exportação TXT local. Nenhuma captação, oferta, pesquisa realizada, recomendação financeira ou alegação científica. As 13 rotas existentes foram preservadas. Para executar: npm ci, npm test -- --watchAll=false, npm run build.
